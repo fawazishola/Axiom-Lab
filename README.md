@@ -1,6 +1,6 @@
 # Axiom Lab
 
-Build the full stack for verifiable intelligence.
+Building the full stack for verifiable intelligence.
 
 Axiom Lab is the umbrella research and engineering effort behind a vertically integrated stack for mathematical reasoning, formal verification, sovereign AI infrastructure, and custom compute. The work spans language design, operating systems, neurosymbolic AI, and hardware.
 
